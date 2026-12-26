@@ -1,3 +1,6 @@
+<img width="2450" height="700" alt="image" src="https://github.com/user-attachments/assets/546ee29e-23ab-432e-a157-58cf37f055ad" />
+
+
 # Financial Data Analysis with Python - Capstone Project
 ### By Faatimah Majothi
 
@@ -12,7 +15,7 @@ Financial data used in this project was sourced from [StockAnalysis.com](https:/
 - Providing the weights at which they may invest in each stock depending on their risk preference
 
 #### Contents:
-The complete project is available in the Jupyter notebook 'FinanceCapstone.ipynb'. The final presentation is available in the 'Financial Data Capstone Presentation.pptx' PowerPoint file. Downloading the file may be necessary for viewing.
+The complete project is available in the Jupyter notebook ['FinanceCapstone.ipynb'](https://github.com/FaatimahMajothi98/Financial-Data-Python-Capstone-Project/blob/main/FinanceCapstone.ipynb). The final presentation is available in the ['Financial Data Capstone Presentation.pptx'](https://github.com/FaatimahMajothi98/Financial-Data-Python-Capstone-Project/blob/main/Financial%20Data%20Capstone%20Presentation.pptx) PowerPoint file. Downloading the file may be necessary for viewing.
 
 All further information can be found in the Jupyter notebook, and any feedback would be greatly appreciated.
 Thank you for taking the time to review this project!
